@@ -1,0 +1,7 @@
+ignores: [
+  "@typescript-eslint/*",
+  "@wdio/*",
+  "eslint-*",
+  "eslint",
+  "tsconfig-*"
+]

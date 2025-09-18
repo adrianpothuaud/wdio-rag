@@ -1,0 +1,29 @@
+[
+  {
+    "id": "VXNlcm5hbWUgSW5wdXQgRmllbGQ6OkxvZ2luIERlbW86OiNsb2dpbi1mb3JtIGlucHV0W2RhdGEtdGVzdGlkPSdsb2dpbi11c2VybmFtZSdd",
+    "createdAt": "2025-09-18T07:45:29.339Z",
+    "updatedAt": "2025-09-18T08:03:10.444Z",
+    "elementDescription": "Username Input Field",
+    "pageTitle": "Login Demo",
+    "selector": "#login-form input[data-testid='login-username']",
+    "working": true
+  },
+  {
+    "id": "UGFzc3dvcmQgSW5wdXQgRmllbGQ6OkxvZ2luIERlbW86OiNsb2dpbi1mb3JtIGlucHV0W3R5cGU9J3Bhc3N3b3JkJ10=",
+    "createdAt": "2025-09-18T07:46:27.935Z",
+    "updatedAt": "2025-09-18T08:03:10.496Z",
+    "elementDescription": "Password Input Field",
+    "pageTitle": "Login Demo",
+    "selector": "#login-form input[type='password']",
+    "working": true
+  },
+  {
+    "id": "U3VibWl0IEJ1dHRvbjo6TG9naW4gRGVtbzo6YnV0dG9uW2RhdGEtdGVzdGlkPSdsb2dpbi1zdWJtaXQnXQ==",
+    "createdAt": "2025-09-18T07:46:32.311Z",
+    "updatedAt": "2025-09-18T08:03:10.551Z",
+    "elementDescription": "Submit Button",
+    "pageTitle": "Login Demo",
+    "selector": "button[data-testid='login-submit']",
+    "working": true
+  }
+]

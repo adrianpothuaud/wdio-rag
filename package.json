@@ -1,0 +1,38 @@
+{
+  "name": "wdio-rag-poc",
+  "type": "module",
+  "scripts": {
+    "check:codestyle:fix": "eslint . --fix",
+    "check:codestyle": "eslint .",
+    "check:deps:outdated": "check-outdated --ignore-pre-releases",
+    "check:deps:unused": "depcheck .",
+    "check:deps": "npm run check:deps:unused && npm run check:deps:outdated",
+    "check:typescript": "tsc --noEmit",
+    "check": "npm run check:codestyle && npm run check:typescript && npm run check:deps",
+    "test": "wdio run wdio.conf.ts"
+  },
+  "dependencies": {
+    "axios": "^1.12.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.30.0",
+    "@types/node": "^24.1.0",
+    "@wdio/cli": "^9.16.2",
+    "@wdio/globals": "^9.16.2",
+    "@wdio/local-runner": "^9.16.2",
+    "@wdio/mocha-framework": "^9.16.2",
+    "@wdio/spec-reporter": "^9.16.2",
+    "@wdio/types": "^9.16.2",
+    "check-outdated": "^2.13.0",
+    "depcheck": "^1.4.7",
+    "eslint": "^9.30.0",
+    "expect-webdriverio": "^5.4.2",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.35.0"
+  },
+  "packageManager": "npm@11.5.2",
+  "engines": {
+    "node": "^22.19",
+    "npm": "^11.5.2"
+  }
+}
